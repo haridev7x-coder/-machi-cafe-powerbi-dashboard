@@ -15,7 +15,7 @@ Revenue, cost, gross profit, margin and orders at a glance.
 
 ### 2. Demand Analysis
 Busiest hours and weekdays. Peak is 6 PM and Saturday.
-![Executive Overview](screenshots/page1-overview.png)
+![Executive Overview](screenshorts/demand_analysis.png)
 
 ### 3. Product Performance
 Best and slowest sellers across 27 products.
