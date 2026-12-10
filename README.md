@@ -11,21 +11,24 @@ and what makes the most money?
 
 ### 1. Executive Overview
 Revenue, cost, gross profit, margin and orders at a glance.
-screenshorts/demand_analysis.png
-
+![Executive Overview]()
 
 ### 2. Demand Analysis
 Busiest hours and weekdays. Peak is 6 PM and Saturday.
+![Executive Overview](screenshots/page1-overview.png)
 
 ### 3. Product Performance
 Best and slowest sellers across 27 products.
+![Executive Overview](screenshots/page1-overview.png)
 
 
 ### 4. Profitability Analysis
 Margin by category and product, and which popular items earn less.
+![Executive Overview](screenshots/page1-overview.png)
 
 ### 5. Sales Trends
 Monthly, quarterly and cumulative revenue through 2025.
+![Executive Overview](screenshots/page1-overview.png)
 
 
 ## Skills shown
