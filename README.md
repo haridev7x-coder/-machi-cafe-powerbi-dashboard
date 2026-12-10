@@ -11,11 +11,11 @@ and what makes the most money?
 
 ### 1. Executive Overview
 Revenue, cost, gross profit, margin and orders at a glance.
-![Executive Overview](screenshots/page1-overview.png)
+![Executive Overview]([screenshots/page1-overview.png](https://github.com/haridev7x-coder/-machi-cafe-powerbi-dashboard/blob/main/screenshorts/demand_analysis.png))
 
 ### 2. Demand Analysis
 Busiest hours and weekdays. Peak is 6 PM and Saturday.
-![Demand Analysis](screenshots/page2-demand.png)
+![Demand Analysis](https://github.com/haridev7x-coder/-machi-cafe-powerbi-dashboard/blob/main/screenshorts/demand_analysis.png)
 
 ### 3. Product Performance
 Best and slowest sellers across 27 products.
