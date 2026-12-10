@@ -11,7 +11,7 @@ and what makes the most money?
 
 ### 1. Executive Overview
 Revenue, cost, gross profit, margin and orders at a glance.
-![Executive Overview](screenshorts/excecutive overview.png)
+![Executive Overview](screenshorts/excecutive_overview.png)
 
 ### 2. Demand Analysis
 Busiest hours and weekdays. Peak is 6 PM and Saturday.
