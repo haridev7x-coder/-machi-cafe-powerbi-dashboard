@@ -11,6 +11,7 @@ and what makes the most money?
 
 ### 1. Executive Overview
 Revenue, cost, gross profit, margin and orders at a glance.
+screenshorts/demand_analysis.png
 
 
 ### 2. Demand Analysis
