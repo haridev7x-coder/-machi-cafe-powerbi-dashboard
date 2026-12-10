@@ -19,7 +19,7 @@ Busiest hours and weekdays. Peak is 6 PM and Saturday.
 
 ### 3. Product Performance
 Best and slowest sellers across 27 products.
-![Executive Overview](screenshots/page1-overview.png)
+![Executive Overview](screenshorts/product_perfomance.png)
 
 
 ### 4. Profitability Analysis
