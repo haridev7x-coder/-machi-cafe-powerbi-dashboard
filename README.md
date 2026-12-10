@@ -28,7 +28,7 @@ Margin by category and product, and which popular items earn less.
 
 ### 5. Sales Trends
 Monthly, quarterly and cumulative revenue through 2025.
-![Executive Overview](screenshots/page1-overview.png)
+![Executive Overview](screenshorts/sales_trend.png)
 
 
 ## Skills shown
