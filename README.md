@@ -24,7 +24,7 @@ Best and slowest sellers across 27 products.
 
 ### 4. Profitability Analysis
 Margin by category and product, and which popular items earn less.
-![Executive Overview](screenshots/page1-overview.png)
+![Executive Overview](screenshorts/profitability_analysis.png)
 
 ### 5. Sales Trends
 Monthly, quarterly and cumulative revenue through 2025.
